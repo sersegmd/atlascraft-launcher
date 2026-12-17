@@ -1,0 +1,45 @@
+appId: com.atlascraft.launcher
+productName: AtlasCraft Launcher
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist-electron/**/*
+  - dist-renderer/**/*
+  - package.json
+asar: true
+extraResources:
+  - from: build/launcher-config.json
+    to: launcher-config.json
+  - from: build/keyset.json
+    to: keyset.json
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Game
+  icon: build/icon.png
+  artifactName: AtlasCraftLauncher-${version}-${arch}.${ext}
+mac:
+  target:
+    - dmg
+  category: public.app-category.games
+  icon: build/icon.png
+  artifactName: AtlasCraftLauncher-${version}-${arch}.${ext}
+  hardenedRuntime: true
+  gatekeeperAssess: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: AtlasCraftLauncher-${version}-${arch}-setup.${ext}
+portable:
+  artifactName: AtlasCraftLauncher-${version}-portable.${ext}

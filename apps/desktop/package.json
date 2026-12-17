@@ -1,0 +1,41 @@
+{
+  "name": "@atlascraft/desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main/index.cjs",
+  "scripts": {
+    "build:renderer": "vite build --config vite.renderer.config.ts",
+    "build:main": "node scripts/build-main.mjs",
+    "dev:renderer": "vite --config vite.renderer.config.ts",
+    "start": "electron .",
+    "predist": "node scripts/generate-icons.mjs",
+    "dist": "electron-builder --config electron-builder.yml"
+  },
+  "dependencies": {
+    "@atlascraft/shared": "workspace:*",
+    "@atlascraft/security": "workspace:*",
+    "@atlascraft/distribution": "workspace:*",
+    "@atlascraft/installer": "workspace:*",
+    "@atlascraft/database": "workspace:*",
+    "@atlascraft/runtime": "workspace:*",
+    "@atlascraft/ui": "workspace:*",
+    "pinia": "^2.3.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "electron": "^37.2.0",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.25.5",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vue-tsc": "^2.2.0"
+  },
+  "build": {
+    "appId": "com.atlascraft.launcher",
+    "productName": "AtlasCraft Launcher"
+  }
+}
