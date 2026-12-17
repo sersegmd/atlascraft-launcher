@@ -1,9 +1,0 @@
-{
-  "extends": "../../tsconfig.base.json",
-  "compilerOptions": {
-    "composite": true,
-    "noEmit": true,
-    "types": ["node"]
-  },
-  "include": ["electron", "renderer/src", "vite.renderer.config.ts", "scripts/build-main.mjs"]
-}
