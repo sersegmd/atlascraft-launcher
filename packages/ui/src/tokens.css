@@ -1,0 +1,51 @@
+/*
+ * AtlasCraft design tokens — premium gaming software, dark-first.
+ * English-only interface (product requirement).
+ */
+:root {
+  /* Surfaces */
+  --bg-base: #0b0e14;
+  --bg-elevated: #131822;
+  --bg-card: #1a2130;
+  --bg-hover: #222b3d;
+  --border-subtle: #2a3448;
+  --border-strong: #3a4a68;
+
+  /* Text */
+  --text-primary: #e8ecf4;
+  --text-secondary: #9aa7bd;
+  --text-muted: #5f6b82;
+
+  /* Brand + states */
+  --accent: #f0a33c;
+  --accent-hover: #ffb84f;
+  --accent-contrast: #14100a;
+  --success: #3ecf8e;
+  --warning: #e6b455;
+  --danger: #e5484d;
+  --info: #4c9aff;
+
+  /* Typography */
+  --font-display: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  /* Radii & spacing */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Elevation */
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.35);
+  --shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.5);
+
+  /* Motion */
+  --transition-fast: 120ms ease;
+  --transition-smooth: 220ms cubic-bezier(0.25, 0.8, 0.4, 1);
+}
