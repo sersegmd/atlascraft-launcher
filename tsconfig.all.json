@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "composite": true
+  },
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/security" },
+    { "path": "packages/database" },
+    { "path": "packages/distribution" },
+    { "path": "packages/installer" },
+    { "path": "packages/runtime" },
+    { "path": "packages/ui" },
+    { "path": "apps/desktop" }
+  ]
+}

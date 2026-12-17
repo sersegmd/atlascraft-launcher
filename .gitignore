@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-electron/
+dist-renderer/
+out/
+release/
+coverage/
+*.log
+.DS_Store
+.env
+*.tsbuildinfo
+tools/mock-distribution-server/fixtures/
+apps/desktop/build/icon.png
+apps/desktop/build/icon.ico
